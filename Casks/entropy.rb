@@ -1,11 +1,8 @@
 cask "entropy" do
-  arch arm: "arm64", intel: "x86_64"
+  version "0.8"
+  sha256 "6ffdc19293e2facbcdd1d7a741898490c569f17adcdd08f3dbece822ea573681"
 
-  version "0.7"
-  sha256 arm:   "30f55673a22cc2a79a708a5249773bf0ef264d178997f926975736cd2055b258",
-         intel: "4ca1d12404b950e7050a5e35e73e9b25c70d4b4f6a91850aa14741f98738a312"
-
-  url "https://github.com/ergohaven/entropy/releases/download/v#{version}/entropy-v#{version}-macos-#{arch}.dmg"
+  url "https://github.com/ergohaven/entropy/releases/download/v#{version}/entropy-v#{version}-macos-universal.dmg"
   name "Entropy"
   desc "Configure programmable keyboards and input devices"
   homepage "https://github.com/ergohaven/entropy"
