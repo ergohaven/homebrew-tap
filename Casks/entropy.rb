@@ -1,6 +1,6 @@
 cask "entropy" do
-  version "0.8"
-  sha256 "6ffdc19293e2facbcdd1d7a741898490c569f17adcdd08f3dbece822ea573681"
+  version "0.9"
+  sha256 "ad13e8def45c7f792d97b91bc00e4ae2f08b9f86653382ebe2284d157cef0b74"
 
   url "https://github.com/ergohaven/entropy/releases/download/v#{version}/entropy-v#{version}-macos-universal.dmg"
   name "Entropy"
